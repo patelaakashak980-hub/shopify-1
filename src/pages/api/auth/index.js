@@ -5,7 +5,7 @@ function generateNonce() {
 }
 
 export default function index(req, res) {
-  const { shop } = req.query;
+  const  shop  = "yahubaba.myshopify.com";
   if (!shop) {
     return res.status(400).send("Missing shop parameter");
   }

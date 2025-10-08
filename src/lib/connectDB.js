@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-const MONGODB_URI = process.env.MONGODB_URI;
+const MONGODB_URI = 'mongodb+srv://bigbearvan4:<db_password>@cluster0.us0whl2.mongodb.net/';
 
 if (!MONGODB_URI) {
   throw new Error("❌ MONGODB_URI is not defined in .env.local");
